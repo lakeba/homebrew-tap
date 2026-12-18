@@ -1,6 +1,6 @@
 cask "claude-bridge" do
-  version "0.6.0"
-  sha256 "6b4ca10ed11722c406ca6534610befcbf579f16969af9a60c9d6b9718f6e747c"
+  version "0.6.1"
+  sha256 "378fa1f8db2001ff0c3ca3bc9c0f7ca0eb9ae0b2a725905a0d476de41d1d721b"
 
   url "https://github.com/lakeba/claude-bridge/releases/download/v#{version}/Claude-Bridge-#{version}.dmg"
   name "Claude Bridge"
