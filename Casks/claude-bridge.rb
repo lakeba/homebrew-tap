@@ -24,8 +24,4 @@ cask "claude-bridge" do
     "~/Library/Preferences/io.github.lakeba.ClaudeBridge.plist",
   ]
 
-  caveats <<~EOS
-    Claude Bridge isn't notarized by Apple yet. If macOS won't open it, go to
-    System Settings → Privacy & Security and click Open Anyway, once.
-  EOS
 end
