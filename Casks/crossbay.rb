@@ -1,6 +1,6 @@
 cask "crossbay" do
-  version "1.6.0"
-  sha256 "ebd38915d6eac0721b1a89fa5cfcd649fc811b800ee45102269ef0efe8dbf583"
+  version "1.6.1"
+  sha256 "ca81b6fbc4a835e357d5d27f39581d33a43a55cbc81250a16eab7d998215b820"
 
   url "https://crossbay.app/download/CrossBay-#{version}.dmg"
   name "CrossBay"
